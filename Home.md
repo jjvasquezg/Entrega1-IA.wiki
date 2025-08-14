@@ -2,5 +2,6 @@
 
 # 📖 Indice
 
-* [1. Desarrollo de un agente de busqueda](Desarrollo-de-un-agente-de-busqueda)
-  * [1.1 Problema](Problema)
+* [1. Desarrollo de un agente de busqueda](1.-Desarrollo-de-un-agente-de-busqueda)
+  * [1.1 Problema](1.1-Problema)
+  * [1.2 Comparación y Elección](1.2-Comparacion-y-Eleccion)
