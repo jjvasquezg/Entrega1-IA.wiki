@@ -5,12 +5,12 @@
 # 📖 Indice
 
 ### [2. Desarrollo de un agente de búsqueda](2.-Desarrollo-de-un-agente-de-busqueda)
-* [2.1 Problema](2.-Desarrollo-de-un-agente-de-busqueda#2.1-problema)
+* [2.1 Problema](2.-Desarrollo-de-un-agente-de-busqueda#2.1-Problema)
 * [2.2 Comparación y Elección](2.-Desarrollo-de-un-agente-de-busqueda#2.2-Comparación-y-Elección)
 * [2.3 Estructura](2.-Desarrollo-de-un-agente-de-busqueda#2.2-Estructura)
 * [2.4 Heurística](2.-Desarrollo-de-un-agente-de-busqueda#2.1-Heurística)
 
-### 3. Problema de Algoritmos Evolutivos
-* 3.1 Problema
+### [3. Problema de Algoritmos Evolutivos](3.-Problema-de-Algoritmos-Evolutivos)
+* [3.1 Problema](3.-Problema-de-Algoritmos-Evolutivos#3.1-Problema
 
   
