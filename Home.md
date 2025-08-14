@@ -5,7 +5,7 @@
 # 📖 Indice
 
 ### [2. Desarrollo de un agente de búsqueda](2.-Desarrollo-de-un-agente-de-busqueda)
-* [2.1 Problema](#problema)
+* [2.1 Problema](2.-Desarrollo-de-un-agente-de-busqueda#problema)
 * 2.2 Comparación y Elección
 * 2.3 Estructura
 * 2.4 Heurística
