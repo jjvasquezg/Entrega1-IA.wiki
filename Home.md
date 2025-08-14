@@ -1,7 +1,16 @@
 > Bienvenido a la Wiki de la Entrega 1 - Introducción a la Inteligencia IA
 
+# Introdución
+
 # 📖 Indice
 
-* [1. Desarrollo de un agente de búsqueda](1.-Desarrollo-de-un-agente-de-busqueda)
-  * [1.1 Problema](1.1-Problema)
-  * [1.2 Comparación y Elección](1.2-Comparacion-y-Eleccion)
+### 2. Desarrollo de un agente de búsqueda
+* 2.1 Problema
+* 2.2 Comparación y Elección
+* 2.3 Estructura
+* 2.4 Heurística
+
+### 3. Problema de Algoritmos Evolutivos
+* 3.1 Problema
+
+  
