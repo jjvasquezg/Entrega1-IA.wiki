@@ -19,7 +19,7 @@
 * [3.2 Análisis](3.-Problema-de-Algoritmos-Evolutivos#32-análisis)
 
 ### [4. Conclusiones](4.-Conclusiones)
-* [4.1 Algoritmo de búsqueda](4.-Conclusiones#algoritmo-de-búsqueda)
-* [4.2 GA](4.-Conclusiones#ga)
+* [4.1 Algoritmo de búsqueda](4.-Conclusiones#41-algoritmo-de-búsqueda)
+* [4.2 GA](4.-Conclusiones#42-ga)
 
   
