@@ -7,7 +7,7 @@
 * [1.2 Tecnologías](1.-Introducción#1.2-Tecnologías)
 * [1.3 Integrantes](1.-Introducción#1.3-Integrantes)
 
-### [2. Desarrollo de un agente de búsqueda](2.-Desarrollo-de-un-agente-de-búsqueda)
+### [2. Desarrollo de un agente de busqueda](2.-Desarrollo-de-un-agente-de-busqueda)
 * [2.1 Problema](2.-Desarrollo-de-un-agente-de-busqueda#2.1-Problema)
 * [2.2 Comparación y Elección](2.-Desarrollo-de-un-agente-de-busqueda#2.2-Comparación-y-Elección)
 * [2.3 Estructura](2.-Desarrollo-de-un-agente-de-busqueda#2.2-Estructura)
