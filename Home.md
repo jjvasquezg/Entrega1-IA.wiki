@@ -10,8 +10,8 @@
 ### [2. Desarrollo de un agente de busqueda](2.-Desarrollo-de-un-agente-de-busqueda)
 * [2.1 Problema](2.-Desarrollo-de-un-agente-de-busqueda#21-problema)
 * [2.2 Comparación y Elección](2.-Desarrollo-de-un-agente-de-busqueda#22-comparación-y-elección)
-* [2.3 Estructura](2.-Desarrollo-de-un-agente-de-busqueda#22-estructura)
-* [2.4 Heurística](2.-Desarrollo-de-un-agente-de-busqueda#21-heurística)
+* [2.3 Estructura](2.-Desarrollo-de-un-agente-de-busqueda#23-estructura)
+* [2.4 Heurística](2.-Desarrollo-de-un-agente-de-busqueda#24-heurística)
 * [2.5 Análisis](2.-Desarrollo-de-un-agente-de-busqueda#25-análisis)
 
 ### [3. Problema de Algoritmos Evolutivos](3.-Problema-de-Algoritmos-Evolutivos)
